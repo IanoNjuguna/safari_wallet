@@ -1,5 +1,13 @@
 # safari_wallet
 
+![React](https://img.shields.io/badge/-React-333333?style=for-the-badge&logo=react&logoColor=61dbfb)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![SCSS](https://img.shields.io/badge/-SCSS-cd6799?style=for-the-badge&logo=SASS&logoColor=white)
+![Base](https://img.shields.io/badge/Coinbase-0052FF?style=for-the-badge&logo=Coinbase&logoColor=white)
+![Pnpm](https://img.shields.io/badge/pnpm-yellow?style=for-the-badge&logo=pnpm&logoColor=white)
+
+
 A non-custodial wallet that works anywhere; even where NFC fails.
 
 `Built for the next billion users.`
@@ -58,7 +66,7 @@ We use the Moralis Web3 Data API for fetching and displaying blockchain data.
 
 *Data Fetching*:
 
-	When the user navigates the app (e.g., views their balance or transaction history), the Flutter code makes secure API calls to the appropriate Moralis EVM API endpoints.
+	When the user navigates the app (e.g., views their balance or transaction history), the code makes secure API calls to the appropriate Moralis EVM API endpoints.
 
 *Data Processing*:
 
@@ -66,5 +74,70 @@ We use the Moralis Web3 Data API for fetching and displaying blockchain data.
 
 *Frontend Display*:
 
-	The app receives the structured data (e.g., token balances, transaction lists, NFT metadata) and renders it using Flutter widgets, creating the user interface for the wallet.
+	The app receives the structured data (e.g., token balances, transaction lists, NFT metadata) and renders, creating the user interface for the wallet.
 
+## Prerequisites
+
+- Git
+- NodeJs
+- pnpm
+
+## Run the Frontend
+
+- Install dependencies
+
+```sh
+pnpm i
+```
+
+- Fill in the environment variables in the `.env` file, refer to the `.env.example` file for the required variables.
+- Make sure [configs](./src/configs/) is updated
+
+## Run Dev
+
+```sh
+pnpm run dev
+```
+
+## Build Prod
+
+```sh
+pnpm run build
+```
+
+## Run the Backend
+
+```bash
+$ cd backend
+```
+
+```bash
+pnpm i
+```
+
+- Fill in the environment variables in the `.env` file, refer to the `.env.example` file for the required variables.
+- Create a [CDP API key](https://portal.cdp.coinbase.com/access/api) and save it as `cdp_api_key.json` in the root of the repository, refer to [cdp_api_key.example.json](./cdp_api_key.example.json).
+
+---
+### Usage `(in development mode)`
+
+Start the Express Server
+
+```bash
+pnpm run dev
+```
+---
+
+### Usage `(in production mode)`
+
+Build the project
+
+```bash
+pnpm run build
+```
+
+Start the Express Server
+
+```bash
+pnpm start
+```
